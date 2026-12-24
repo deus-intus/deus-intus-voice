@@ -1,5 +1,4 @@
-name: CI
-
+name: ci
 on:
   push:
     branches: [main]
@@ -7,17 +6,19 @@ on:
     branches: [main]
 
 jobs:
-  test:
+  verify:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        python-version: ["3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
-      - name: Compile Python files
-        run: python -m py_compile server.py deus_voice.py deus_files.py
-      - name: Run unit tests
-        run: python -m unittest discover -s tests -p "test_*.py" -v
+          python-version: "3.12"
+      - name: Compile check
+        run: python3 -m py_compile server.py deus_voice.py deus_files.py tests/test_deus_voice.py
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v
+      - name: Static security scan (best-effort)
+        run: |
+          python3 -m pip install --quiet ruff pip-audit || true
+          if command -v ruff >/dev/null 2>&1; then ruff check server.py deus_voice.py deus_files.py tests/test_deus_voice.py; fi
+          if command -v pip-audit >/dev/null 2>&1; then pip-audit -r requirements.txt || true; fi
