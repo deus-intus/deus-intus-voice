@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>Deus</title><meta name="theme-color" content="#0B213A">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Deus">
+<link rel="manifest" href="/voice.webmanifest"><link rel="icon" href="/voice-icon-192.png"><link rel="apple-touch-icon" href="/voice-icon-192.png">
+<link rel="stylesheet" href="/voice.css">
+<script src="/voice-orb.js" defer></script><script src="/voice.js" defer></script></head><body class="home">
+<header><h1>Deus</h1><div class="modes" role="group" aria-label="Where Deus thinks"><button id="live" aria-pressed="true">Live</button><button id="private" aria-pressed="false">Private</button></div>
+<button id="more" class="plain" aria-label="Menu" aria-haspopup="dialog">&#8942;</button></header>
+<p id="where"></p>
+<main id="talk" aria-live="polite"><section id="welcome"><div id="stage"></div><h2>What do you need?</h2>
+<div class="tries"><button class="try">What’s in my diary tomorrow?</button><button class="try">Read me my unread email from today</button><button class="try">How is my Mac doing?</button><button class="try" data-add>Add a file, photo or recording</button></div></section></main>
+<footer><p id="status" role="status">Tap to talk</p>
+<div class="bar"><input type="file" id="file" multiple hidden><form id="type"><button type="button" id="add" aria-label="Add a file or photo">+</button><label class="hidden" for="words">Message</label><textarea id="words" rows="1" placeholder="Type to Deus" enterkeyhint="send"></textarea><button id="send" aria-label="Send">&#8593;</button></form>
+<div id="dock"><button id="mic" aria-label="Talk to Deus"><canvas id="orb" aria-hidden="true"></canvas><svg viewBox="0 0 24 24" aria-hidden="true"><path class="on" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm6-3a6 6 0 0 1-12 0M12 18v3"/><path class="off" d="M8 8h8v8H8z"/></svg></button></div></div></footer>
+<audio id="voice" autoplay playsinline></audio>
+<dialog id="menu"><h2>Deus can use</h2><p>Your diary, email, Drive and GitHub, plus every app connected in Composio. It can search your notebooks, and read any document, spreadsheet, photo, recording or video you add. It can open a web page and show you, and lay answers out as tables, charts and timelines. It can open apps, change the volume and run shortcuts on your Mac. The codons do sums and checks. Software jobs are built by one agent and reviewed by another. Anything that sends, changes, builds or touches your Mac waits for you to tap Approve.</p>
+<h3>Specialists</h3><div id="people"></div><button id="fresh" class="secondary">Start a new conversation</button><button id="shut" class="primary">Close</button></dialog>
+</body></html>

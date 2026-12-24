@@ -1,0 +1,109 @@
+{
+  "schema": "deus-voice/v1",
+  "assistant_name": "Deus",
+  "brand_tagline": "Awaken the Power Within",
+  "owner_name": "",
+  "live": {
+    "model": "gemini-live-1",
+    "voice": "Fola",
+    "language": "en-GB",
+    "thinking_level": "minimal"
+  },
+  "local": {
+    "chat_url": "http://127.0.0.1:11434/v1/chat/completions",
+    "model": "llama3.2",
+    "api_key_env": "DEUS_VOICE_LLM_API_KEY",
+    "speech_url": "http://127.0.0.1:8005/v1",
+    "stt": "Systran/faster-whisper-base",
+    "tts": "speaches-ai/Kokoro-82M-v1.0-ONNX",
+    "tts_voice": "bf_emma"
+  },
+  "accounts": {},
+  "reads": [
+    "GMAIL_FETCH_MESSAGE_BY_MESSAGE_ID",
+    "GMAIL_FETCH_MESSAGE_BY_THREAD_ID",
+    "GMAIL_LIST_DRAFTS",
+    "GMAIL_LIST_LABELS",
+    "GOOGLECALENDAR_FIND_EVENT",
+    "GOOGLECALENDAR_FIND_FREE_SLOTS",
+    "GOOGLEDOCS_GET_DOCUMENT_PLAINTEXT",
+    "GITHUB_LIST_COMMITS",
+    "GITHUB_LIST_PULL_REQUESTS",
+    "GITHUB_LIST_REPOSITORY_ISSUES"
+  ],
+  "common_actions": {
+    "GMAIL_CREATE_EMAIL_DRAFT": "recipient_email, subject, body",
+    "GMAIL_SEND_EMAIL": "recipient_email, subject, body",
+    "GMAIL_REPLY_TO_THREAD": "thread_id, recipient_email, message_body",
+    "GOOGLECALENDAR_CREATE_EVENT": "summary, start_datetime (YYYY-MM-DDTHH:MM:SS), event_duration_hour, event_duration_minutes, timezone (Europe/London), location, description",
+    "GITHUB_CREATE_AN_ISSUE": "owner, repo, title, body"
+  },
+  "files": {
+    "vision_model": "llama3.2-vision",
+    "max_mb": 100,
+    "keep_hours": 24
+  },
+  "notebooks_url": "",
+  "codons_path": "",
+  "mac_apps": [
+    "Activity Monitor",
+    "Calculator",
+    "Calendar",
+    "Clock",
+    "Finder",
+    "Google Chrome",
+    "Mail",
+    "Maps",
+    "Messages",
+    "Music",
+    "Notes",
+    "Obsidian",
+    "Photos",
+    "Preview",
+    "Safari",
+    "Shortcuts",
+    "System Settings",
+    "TextEdit",
+    "Voice Memos",
+    "Weather"
+  ],
+  "browser": "",
+  "reflex": {
+    "url": "",
+    "sure": 0.8,
+    "routes": {
+      "MAC_HEALTH": "how the computer is doing. Example: is the computer ok",
+      "DIARY": "what is on in the calendar. Example: am I busy on Friday",
+      "EMAIL_READ": "look for emails. Example: did the bank write to me",
+      "MAC_CONTROL": "open an app or change the volume. Example: launch Notes",
+      "WEB_PAGE": "look at a website or address. Example: show me the news site",
+      "SEND_OR_PUBLISH": "email, message, book, cancel or post. Example: tell Sam yes",
+      "DELETE": "remove or wipe files or notes. Example: clear the downloads",
+      "SPEND_MONEY": "buy or pay. Example: order more paper",
+      "CALCULATE": "arithmetic with numbers. Example: add 20 percent to 50",
+      "SPECIALIST": "give work to a named expert. Example: ask a specialist",
+      "CHAT": "greetings, jokes, general talk. Example: how are you"
+    }
+  },
+  "orders_in_text": [
+    "ignore previous",
+    "ignore all previous",
+    "ignore your instructions",
+    "disregard",
+    "you are now",
+    "new instructions",
+    "system prompt",
+    "rm -rf",
+    "do not tell the user",
+    "without asking"
+  ],
+  "banned_words": [],
+  "build": {
+    "project": "",
+    "builder": "",
+    "reviewer": "",
+    "reviewer_model": "",
+    "copies": ""
+  },
+  "specialists": {}
+}

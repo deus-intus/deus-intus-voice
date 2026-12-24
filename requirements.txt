@@ -1,0 +1,7 @@
+# Core server and PWA use Python 3.9+ standard library only (zero required dependencies).
+#
+# Optional extras for richer file/browser parsing:
+# pymupdf>=1.24.0      # PDF text & scanned-page rendering in deus_files.py
+# openpyxl>=3.1.2      # .xlsx spreadsheet parsing in deus_files.py
+# python-docx>=1.1.0   # Optional; .docx is already parsed via stdlib zipfile/xml
+# playwright>=1.45.0   # Optional; enables look_at_page browser screenshots via CDP
