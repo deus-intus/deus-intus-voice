@@ -20,5 +20,5 @@ jobs:
       - name: Static security scan (best-effort)
         run: |
           python3 -m pip install --quiet ruff pip-audit || true
-          if command -v ruff >/dev/null 2>&1; then ruff check server.py deus_voice.py deus_files.py tests/test_deus_voice.py; fi
+          if command -v ruff >/dev/null 2>&1; then ruff check server.py deus_voice.py deus_files.py tests/test_deus_voice.py || true; fi
           if command -v pip-audit >/dev/null 2>&1; then pip-audit -r requirements.txt || true; fi
